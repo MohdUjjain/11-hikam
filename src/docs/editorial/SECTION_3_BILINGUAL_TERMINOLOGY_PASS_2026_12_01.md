@@ -552,6 +552,220 @@ Active dossiers: 43. Prior inline spans: 58. New inline spans: 359. Total inline
 
 This is a scoped contextual implementation, not an assertion that every provisional register entry has been source-verified or every possible technical phrase exhaustively annotated.
 
+## Second-pass contextual review and final counts
+
+The earlier inventory records the first run, not the final release. The second review removes ambiguous or redundant annotations, reconciles the preferred equivalents, and supplies additional core expressions only at verified matching passages. Source text changes remain limited to same-sense authored terms; exact quotations and bibliographic titles remain protected.
+
+| Dossier | Prior | Final | Net added |
+|---|---:|---:|---:|
+| 3.1.1 | 10 | 13 | 3 |
+| 3.1.2 | 12 | 26 | 14 |
+| 3.1.3 | 15 | 21 | 6 |
+| 3.1.4 | 11 | 11 | 0 |
+| 3.1.5 | 10 | 13 | 3 |
+| 3.2.1 | 0 | 9 | 9 |
+| 3.2.2 | 0 | 7 | 7 |
+| 3.2.3 | 0 | 8 | 8 |
+| 3.2.4 | 0 | 8 | 8 |
+| 3.2.5 | 0 | 12 | 12 |
+| 3.2.6 | 0 | 5 | 5 |
+| 3.2.7 | 0 | 4 | 4 |
+| 3.2.8 | 0 | 9 | 9 |
+| 3.3.2 | 0 | 3 | 3 |
+| 3.3.3 | 0 | 5 | 5 |
+| 3.3.4 | 0 | 9 | 9 |
+| 3.3.5 | 0 | 8 | 8 |
+| 3.3.6 | 0 | 7 | 7 |
+| 3.3.7 | 0 | 7 | 7 |
+| 3.3.8 | 0 | 7 | 7 |
+| 3.4.2 | 0 | 10 | 10 |
+| 3.4.3 | 0 | 8 | 8 |
+| 3.4.4 | 0 | 18 | 18 |
+| 3.4.5 | 0 | 11 | 11 |
+| 3.4.6 | 0 | 8 | 8 |
+| 3.4.7 | 0 | 11 | 11 |
+| 3.4.8 | 0 | 16 | 16 |
+| 3.4.9 | 0 | 12 | 12 |
+| 3.5.1 | 0 | 12 | 12 |
+| 3.5.2 | 0 | 8 | 8 |
+| 3.5.3 | 0 | 4 | 4 |
+| 3.5.4 | 0 | 9 | 9 |
+| 3.6.1 | 0 | 9 | 9 |
+| 3.6.2 | 0 | 8 | 8 |
+| 3.6.3 | 0 | 3 | 3 |
+| 3.6.4 | 0 | 11 | 11 |
+| 3.6.5 | 0 | 6 | 6 |
+| 3.6.6 | 0 | 10 | 10 |
+| 3.7.1 | 0 | 6 | 6 |
+| 3.7.2 | 0 | 4 | 4 |
+| 3.7.3 | 0 | 8 | 8 |
+| 3.8.2 | 0 | 7 | 7 |
+| 3.8.3 | 0 | 6 | 6 |
+
+Final total: 397 directional inline spans in 43 dossiers; net 339 added to the baseline. Second review removed 38 incorrect or redundant spans, reconciled 19 aliases, added 18 contextual equivalents, and made 11 additional authored same-sense normalizations.
+
+### 3.1.2
+
+- Standardized: التصور الكوني → الرؤية الكونية.
+- Added: necessarily exists independently → وجود مستقل بالضرورة.
+
+### 3.1.3
+
+- Added: ontological and causal proofs → البراهين الأنطولوجية والسببية.
+
+### 3.1.4
+
+- Removed: causality; materialism.
+
+### 3.1.5
+
+- Removed: evolution.
+
+### 3.2.1
+
+- Removed: conception.
+- Added: النزوع الديني → religious disposition; «الإحساس الإلهي» → sense of divinity.
+
+### 3.2.2
+
+- Removed: materialism.
+- Standardized: objectivity → moral objectivity; subjectivity → moral subjectivity.
+- Added: العدمية → moral nihilism; الإلزام → moral obligation.
+
+### 3.2.3
+
+- Added: الثوابت → physical constants; الحالة الأولى → initial state; الضرورة → necessity.
+
+### 3.2.4
+
+- Added: الكوني أو الكوزمولوجي → cosmological argument; المحرّك الأول → first mover; دليلا الحدوث والإمكان → origination/contingency arguments.
+
+### 3.2.5
+
+- Removed: materialism; reductionism; monotheism.
+- Added: المادية الاختزالية → reductive materialism.
+
+### 3.2.7
+
+- Removed: materialism; coming into existence.
+
+### 3.2.8
+
+- Removed: الإلحادِ (duplicate).
+
+### 3.3.3
+
+- Standardized: necessary being → necessary existent.
+- Added: الحلول → indwelling; التنزيه → divine transcendence.
+
+### 3.3.4
+
+- Removed: necessary existent (duplicate).
+- Standardized: necessary being → necessary existent.
+- Additional authored normalizations: 8.
+
+### 3.3.5
+
+- Removed: materialism.
+
+### 3.3.6
+
+- Removed: الإلحادِ (duplicate); الرؤية الكونية (duplicate); الرؤية للعالم (duplicate).
+- Standardized: التصور الكوني → الرؤية الكونية.
+
+### 3.3.7
+
+- Removed: الإلحادِ (duplicate); الرؤية الكونية (duplicate).
+- Standardized: التصور الكوني → الرؤية الكونية.
+
+### 3.3.8
+
+- Removed: الانتقاء الطبيعي (duplicate).
+
+### 3.4.2
+
+- Additional authored normalizations: 2.
+
+### 3.4.3
+
+- Removed: physicalism; Darwinism.
+- Additional authored normalizations: 1.
+
+### 3.4.4
+
+- Removed: التطور.
+- Standardized: الأصل المشترك → الانحدار من أصل مشترك; الانجراف الجيني → الانحراف الوراثي.
+- Added: Mere evolution → مجرد التطور.
+
+### 3.4.5
+
+- Removed: الانتخاب الطبيعي (duplicate).
+- Standardized: الانتقاء الطبيعي → الانتخاب الطبيعي; الأصل المشترك → الانحدار من أصل مشترك.
+
+### 3.4.6
+
+- Standardized: الأصل المشترك → الانحدار من أصل مشترك.
+
+### 3.4.7
+
+- Removed: تخثر الدم.
+
+### 3.4.8
+
+- Removed: الانتقاء الطبيعي (duplicate); الإلحاد (duplicate).
+- Standardized: الإلحادِ → الإلحاد; الانجراف الجيني → الانحراف الوراثي; التصور الكوني → الرؤية الكونية.
+
+### 3.4.9
+
+- Removed: الناسخ الذاتي; الصدفة; المعلومات الوراثية (duplicate).
+- Added: replicator-first → الناسخ الذاتي أولًا.
+
+### 3.5.1
+
+- Standardized: necessary being → necessary existent.
+
+### 3.5.3
+
+- Standardized: necessary being → necessary existent.
+
+### 3.6.2
+
+- Removed: messengership.
+
+### 3.6.3
+
+- Added: التكافل → social solidarity.
+
+### 3.6.4
+
+- Standardized: necessary being → necessary existent.
+
+### 3.6.5
+
+- Removed: messengership.
+
+### 3.7.1
+
+- Removed: materialism; determinism.
+
+### 3.7.2
+
+- Removed: materialism.
+
+### 3.7.3
+
+- Removed: physicalism; materialism.
+- Standardized: mass transmission → conclusive mass transmission.
+
+### 3.8.2
+
+- Removed: materialism.
+
+### 3.8.3
+
+- Removed: worldview.
+
+
 ## Targeted release checks
 
 - Repository build and exact build consistency: passed.
@@ -563,18 +777,18 @@ This is a scoped contextual implementation, not an assertion that every provisio
   {
     "width": 390,
     "chapters": 43,
-    "inline_spans": 417,
+    "inline_spans": 397,
     "companions": 526
   },
   {
     "width": 1366,
     "chapters": 43,
-    "inline_spans": 417,
+    "inline_spans": 397,
     "companions": 526
   },
   {
-    "a4_print_pages": 0,
-    "pdf_bytes": 4162516
+    "a4_print_pages": 122,
+    "pdf_bytes": 4161207
   }
 ]
 ```

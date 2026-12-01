@@ -1,7 +1,7 @@
 # Takhassus Dossiers — Bilingual Terminology Master Register
 
 **توحيد المصطلحات الفلسفية والعلمية بين العربية والإنجليزية**  
-Version 0.3 · 1 December 2026 · Editorial working register  
+Version 0.4 · 1 December 2026 · Editorial working register  
 Suggested repository location: `src/docs/editorial/BILINGUAL_TERMINOLOGY_MASTER_REGISTER.md`
 
 ## 1. Binding rules for this pass
@@ -460,3 +460,29 @@ The contextual pass uses preferred expressions at meaningful occurrences in 43 a
 | 3.8.2 | التعارض | conflict |
 | 3.8.2 | التمايز | independence |
 | 3.8.3 | الرؤية الكونية التوحيدية | monotheistic worldview |
+
+
+### Context-review refinements
+
+Opposite-language aliases were reconciled to the preferred entries rather than presenting competing translations. In particular: worldview = الرؤية الكونية; natural selection = الانتخاب الطبيعي; common descent = الانحدار من أصل مشترك; genetic information = المعلومات الجينية; necessary existent = واجب الوجود. Adjectival material/physical expressions are not annotated as philosophical materialism/physicalism; الرسالة is not glossed as messengership when it denotes the message itself. Longer technical expressions are kept whole. The following additional local contextual equivalents are used in the final review.
+
+| Dossier | Source expression | Inline equivalent |
+|---|---|---|
+| 3.1.2 | necessarily exists independently | وجود مستقل بالضرورة |
+| 3.1.3 | ontological and causal proofs | البراهين الأنطولوجية والسببية |
+| 3.2.1 | النزوع الديني | religious disposition |
+| 3.2.1 | «الإحساس الإلهي» | sense of divinity |
+| 3.2.2 | العدمية | moral nihilism |
+| 3.2.2 | الإلزام | moral obligation |
+| 3.2.3 | الثوابت | physical constants |
+| 3.2.3 | الحالة الأولى | initial state |
+| 3.2.3 | الضرورة | necessity |
+| 3.2.4 | الكوني أو الكوزمولوجي | cosmological argument |
+| 3.2.4 | المحرّك الأول | first mover |
+| 3.2.4 | دليلا الحدوث والإمكان | origination/contingency arguments |
+| 3.2.5 | المادية الاختزالية | reductive materialism |
+| 3.3.3 | الحلول | indwelling |
+| 3.3.3 | التنزيه | divine transcendence |
+| 3.4.4 | Mere evolution | مجرد التطور |
+| 3.4.9 | replicator-first | الناسخ الذاتي أولًا |
+| 3.6.3 | التكافل | social solidarity |
