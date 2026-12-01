@@ -119,6 +119,7 @@ raw+="""
 325|Alexis de Tocqueville|ألكسيس دو توكفيل||توكفيل
 362|Robert C. Solomon|روبرت سي سولومون||روبرت س. سولومون;سولومون
 335|Yates|ييتس||ييتس
+351|Ravi Zacharias|رافي زكريا||رافي زكريا
 351|Snyder|سنايدر||سنايدر
 351|J. S. Whale|ج. س. ويل||ج. أس. ويل;ج. إس. ويل
 365|Ibn Taymiyya|ابن تيمية||ابن تيمية
@@ -152,7 +153,6 @@ for line in raw.splitlines():
     if short:d['short']=short
 # Keep source language and written name unchanged. Initials are for long inline labels only.
 shorts={
- 'Frederick Copleston':'F. Copleston',
  'Georg Wilhelm Friedrich Hegel':'G. W. F. Hegel',
  'Thomas Henry Huxley':'T. H. Huxley',
  'Muhammad ibn Yaqub al-Kulayni':'Muhammad al-Kulayni',
@@ -269,6 +269,7 @@ for file in sorted((SRC/'chapters').glob('subtopic-3-*.html')):
                 # A Latin name inside a parenthetical pair is already bilingual.
                 if not ar and re.search(r'\(\s*$',data[:a]) and any(aa in data[max(0,a-100):a] for aa in possible[en]['ar_alias']):paired.add(en);continue
                 rank=rank_node(st,data,a)
+                if en=='Frederick Copleston' and 'p' not in tags(st):continue
                 if rank is None or overlaps(a,b,protected_ranges(data)):continue
                 # Don't modify labels that are in an existing parenthetical expression.
                 if data[:a].count('(')>data[:a].count(')'):continue
