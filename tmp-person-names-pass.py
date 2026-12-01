@@ -111,6 +111,10 @@ def anchor_indices(ch,items):
 # Chapter-specific curated identity mappings; no unscoped name replacement.
 raw=Path('tmp-person-names-register.txt').read_text(encoding='utf8')
 raw+="""
+323|Gordon J. Van Wylen|غوردون فان وايلن||فن وايلن;فان وايلن
+348|Robert Wesson|روبرت ويسون|Wesson|
+348|Gerd B. Müller|غيرد مولر|Müller;Muller|
+348|Pierre-Paul Grassé|بيير بول غراسيه|Grassé;Grasse|
 325|Tayeb Bouazza|الطيب بوعزة||بوعزة
 325|Alexis de Tocqueville|ألكسيس دو توكفيل||توكفيل
 362|Robert C. Solomon|روبرت سي سولومون||روبرت س. سولومون;سولومون
@@ -135,8 +139,8 @@ for line in raw.splitlines():
     scope=set(keys.split(','))
     if en=='Karl Marx':scope.discard('322')
     if en=='Moses':scope.discard('362')
-    if en=='Thomas Henry Huxley':scope.discard('351')
-    if en=='Edward O. Wilson':continue # surname in illustrative bird example: identity not established
+    if en=='Thomas Henry Huxley':scope.update({'351','345'})
+    if en=='Edward O. Wilson':scope.add('348') # verified against Intelligent Evolution, Harvard Magazine, 2005
     if en=='Muhammad':
         aa='النبي محمد;محمد ﷺ;محمد صلى الله عليه وآله وسلم;محمد صلى الله عليه وآله;محمد صلى الله عليه وسلم;النبي ﷺ;النبي صلى الله عليه وسلم;النبي صلى الله عليه وآله;رسول الله صلى الله عليه وسلم;رسول الله صلى الله عليه وآله'
     if en=='Abraham':aa='إبراهيم عليه السلام;إبراهيم'
@@ -179,8 +183,8 @@ ids={name:f'PN-{i:03d}' for i,name in enumerate(sorted(registry,key=str.casefold
 AR=re.compile(r'[\u0600-\u06ff]')
 def person_span(en,eq,source_ar):
     lang,direction=('en','ltr') if source_ar else ('ar','rtl')
-    return '&nbsp;<bdi lang="'+lang+'" dir="'+direction+'" style="white-space:nowrap" data-person-name="'+ids[en]+'">('+escape(eq,quote=False).replace(' ','&nbsp;')+')</bdi>'
-PN=re.compile(r'&nbsp;<bdi lang="(?:ar|en)" dir="(?:rtl|ltr)" style="white-space:nowrap" data-person-name="PN-\d+">\([^<]*\)</bdi>')
+    return ' <bdi lang="'+lang+'" dir="'+direction+'" style="white-space:nowrap" data-person-name="'+ids[en]+'">('+escape(eq,quote=False).replace(' ','&nbsp;')+')</bdi>'
+PN=re.compile(r' <bdi lang="(?:ar|en)" dir="(?:rtl|ltr)" style="white-space:nowrap" data-person-name="PN-\d+">\([^<]*\)</bdi>')
 def match_name(data,alias,is_ar):
     # Exact case for Roman names, optional Arabic conjunction/preposition prefix.
     n,pos=arabic_map(data) if is_ar else (data,list(range(len(data))))
@@ -311,16 +315,16 @@ MAN.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='u
 reg=SRC/'docs/editorial/BILINGUAL_PERSON_NAME_REGISTER.md'
 lines=['# Bilingual personal-name register — Section 3','',
 'Scope: the 43 active Section 3 dossiers (3.1–3.8), baseline e2233cae5e2044f0c91b6256655164fb29062079. This is a separate editorial register linked conceptually to BILINGUAL_TERMINOLOGY_MASTER_REGISTER.md. It records the matching names in the canonical dossier HTML, not every person in the complete assigned books.','',
-'Policy: one contextual inline opposite-language form per identity per dossier, byline preferred for the dossier author; original wording, spelling variants, quoted text, work titles, source metadata and companion text are unchanged. Existing opposite-language pairs count as coverage. Roman-script names in Arabic text receive Arabic, and vice versa. Short display forms use established initials where necessary for narrow screens; the register retains the fuller identity. Arabic renderings are conventional spellings or transliterations, not a claim of official author-approved spellings.','',
+'Policy: one contextual inline opposite-language form per identity per dossier, byline preferred for the dossier author; original wording, spelling variants, quoted text, work titles, source metadata and companion text are unchanged. Existing opposite-language pairs count as coverage. Roman-script names in Arabic text receive Arabic, and vice versa. The parentheses are non-breaking internally but may wrap as a unit after the name. Short display forms use established initials where necessary for narrow screens; the register retains the fuller identity. Arabic renderings are conventional spellings or transliterations, not a claim of official author-approved spellings.','',
 'The register is a contextual inventory rather than a verified biographical dictionary. Illustrative named characters, traditional religious figures and clearly identifiable name-bearing eponyms are included where detected. Entries with uncertain identity or only unsafe/protected matches remain held.','',
 '## Name inventory','','| ID | English / Roman name | Arabic name | Inline English form | Dossiers (inserted / already paired / held) |','|---|---|---|---|---|']
 for en in sorted(ledger,key=str.casefold):
     d=registry[en]; loc='; '.join(ch[2:].replace('-','.')+' ('+status+')' for ch,status in ledger[en])
     lines.append(f"| {ids[en]} | {en} | {d['ar']} | {d['short']} | {loc} |")
-lines+=['','## Explicit identity holds','',
-'- 3.2.3: فن وايلن — exact Roman name not confirmed.',
-'- 3.4.8: Wilson — given name and identity not confirmed from the bird illustration; Smith in Smith-of-the-gaps is an illustrative character, not an identification with a real scholar.',
-'- 3.5.1: هكسلي — surname alone does not establish which Huxley is meant in the clock illustration. Snyder is retained as surname only.',
+lines+=['','## Identity verification and holds','',
+'- 3.2.3: Gordon J. Van Wylen is confirmed by the thermodynamics passage about the universe’s initial low entropy (Gordon J. Van Wylen and Richard E. Sonntag, *Introduction to Thermodynamics*).',
+'- 3.4.8: Edward O. Wilson is confirmed by the red/blue/green-eyed bird example in [Intelligent Evolution](https://www.harvardmagazine.com/2005/11/intelligent-evolution-html). Smith in Smith-of-the-gaps is an illustrative character, not an identification with a real scholar.',
+'- 3.5.1: Thomas Henry Huxley is confirmed by the clock passage in [Professor Huxley as a Machine](https://cs.clarku.edu/huxley/comm/Hutton/Hut-Mach.html). Snyder is retained as surname only.',
 '- 3.6.6: جان رايوث — Roman spelling not established.',
 '- 3.7.1: هوبر — the source spelling is retained; no speculative identification.',
 '- 3.3.5: Harris and Yates are retained as surnames, not conflated with similarly named authors.',
