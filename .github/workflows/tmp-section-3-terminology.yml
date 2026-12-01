@@ -1,0 +1,105 @@
+name: Isolated Section 3 terminology migration
+on:
+  push:
+    branches:
+      - editorial/bilingual-terminology-section-3-completion
+    paths:
+      - '.github/workflows/tmp-section-3-terminology.yml'
+permissions:
+  contents: write
+jobs:
+  migrate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Apply scoped terminology and verify anchors
+        run: |
+          python tmp-terminology-pass.py
+          python src/build.py
+          python src/build.py --check
+          python src/tests/verify_publication.py
+          python src/tests/verify_reading_companions.py
+          git diff --stat
+      - name: Targeted browser checks
+        run: |
+          python -m pip install playwright==1.57.0 pypdf==5.9.0
+          python -m playwright install chromium
+          python - <<'PY'
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+          from threading import Thread
+          from functools import partial
+          import json
+          root=Path.cwd()
+          total=len(json.loads((root/'src/reading_companions.json').read_text())['companions'])
+          server=ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,directory=str(root)))
+          Thread(target=server.serve_forever,daemon=True).start()
+          url=f'http://127.0.0.1:{server.server_port}/'
+          report=[]
+          with sync_playwright() as p:
+              browser=p.chromium.launch(headless=True,args=['--no-sandbox'])
+              for width in (390,1366):
+                  ctx=browser.new_context(viewport={'width':width,'height':820},service_workers='block',reduced_motion='reduce')
+                  ctx.route('https://fonts.googleapis.com/**',lambda route:route.abort())
+                  ctx.route('https://fonts.gstatic.com/**',lambda route:route.abort())
+                  page=ctx.new_page()
+                  errors=[]
+                  page.on('pageerror',lambda e: errors.append(str(e)))
+                  page.goto(url,wait_until='domcontentloaded',timeout=60000)
+                  page.wait_for_function('(n)=>window.__hikamReadingCompanions && window.__hikamReadingCompanions.attached()===n',arg=total,timeout=30000)
+                  assert page.evaluate('window.__hikamReadingCompanions.failed()')==[]
+                  results=page.evaluate("""() => {
+                    const chapters=[...document.querySelectorAll('section.chapter[id^="ch3-"]')];
+                    const selector='bdi[style="white-space:nowrap"]';
+                    const result=[];
+                    for(const ch of chapters){
+                      const terms=[...ch.querySelectorAll(selector)];
+                      const bad=terms.filter(e=>e.getClientRects().length>1 || getComputedStyle(e).whiteSpace!=='nowrap' || getComputedStyle(e).direction!==e.dir || !e.textContent.startsWith('(') || !e.textContent.endsWith(')') || / /.test(e.textContent));
+                      const overs=terms.filter(e=>{const r=e.getBoundingClientRect();return r.width>0 && (r.left<-2||r.right>innerWidth+2);});
+                      result.push({id:ch.id,terms:terms.length,bad:bad.map(e=>e.textContent),overflow:overs.map(e=>e.textContent)});
+                    }
+                    return result;
+                  }""")
+                  assert len(results)==43 and all(x['terms']>0 for x in results),results
+                  assert all(not x['bad'] for x in results),[x for x in results if x['bad']]
+                  assert all(not x['overflow'] for x in results),[x for x in results if x['overflow']]
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+2')
+                  assert not errors,errors
+                  report.append({'width':width,'chapters':len(results),'inline_spans':sum(x['terms'] for x in results),'companions':total})
+                  ctx.close()
+              # A4 print clones for representative bilingual material.
+              ctx=browser.new_context(viewport={'width':1024,'height':820},service_workers='block')
+              page=ctx.new_page();page.goto(url,wait_until='domcontentloaded',timeout=60000)
+              page.wait_for_function('()=>window.__printControl')
+              page.evaluate("""()=>{window.__printControl.setFilter(['ch3-1-2','ch3-2-1','ch3-3-4','ch3-4-4','ch3-5-4','ch3-7-1','ch3-8-3']);window.__printControl.includeRevision(true);window.dispatchEvent(new Event('beforeprint'));}""")
+              page.emulate_media(media='print')
+              sheets=page.locator('.js-print-page')
+              assert sheets.count()>0
+              assert page.locator('.js-print-page bdi[style="white-space:nowrap"]').count()>0
+              overflow=page.evaluate("()=>[...document.querySelectorAll('.js-print-page .js-page-content')].filter(e=>e.scrollWidth-e.clientWidth>3).map(e=>e.scrollWidth-e.clientWidth)")
+              assert not overflow,overflow
+              pdf=page.pdf(print_background=True,prefer_css_page_size=True)
+              assert pdf.startswith(b'%PDF') and len(pdf)>10000
+              report.append({'a4_print_pages':sheets.count(),'pdf_bytes':len(pdf)})
+              page.evaluate("window.dispatchEvent(new Event('afterprint'))")
+              ctx.close();browser.close()
+          server.shutdown()
+          print(json.dumps(report,ensure_ascii=False))
+          audit=root/'src/docs/editorial/SECTION_3_BILINGUAL_TERMINOLOGY_PASS_2026_12_01.md'
+          with audit.open('a',encoding='utf8') as f:
+              f.write('\n## Targeted release checks\n\n- Repository build and exact build consistency: passed.\n- Publication and 526 Reading Companion static checks: passed.\n- Chromium screen checks and sampled A4 print: passed.\n\n```json\n'+json.dumps(report,ensure_ascii=False,indent=2)+'\n```\n')
+          PY
+      - name: Commit generated release on isolated branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/chapters/subtopic-3-*.html src/reading_companions.json src/docs/editorial/BILINGUAL_TERMINOLOGY_MASTER_REGISTER.md src/docs/editorial/SECTION_3_BILINGUAL_TERMINOLOGY_PASS_2026_12_01.md index.html src/philosophy_study_notes.html service-worker.js
+          git commit -m "Complete Section 3 contextual bilingual terminology pass and rebuild publication"
+          git push origin HEAD:refs/heads/editorial/bilingual-terminology-section-3-completion
