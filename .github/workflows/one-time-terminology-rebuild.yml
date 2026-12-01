@@ -1,0 +1,42 @@
+name: One-time terminology publication rebuild
+on:
+  push:
+    branches:
+      - build/terminology-publication-preview-20261201
+permissions:
+  contents: write
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rebuild and verify existing publication
+        run: |
+          python src/build.py
+          python src/build.py --check
+          git diff --stat
+      - name: Check generated annotations
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          pattern = r'<bdi lang="(?:ar|en)" dir="(?:rtl|ltr)" style="white-space:nowrap">\('
+          for path in ('src/chapters/subtopic-3-1.html','index.html','src/philosophy_study_notes.html'):
+              count = len(re.findall(pattern, Path(path).read_text(encoding='utf-8')))
+              print(path, count)
+              assert count >= 58
+          PY
+      - name: Commit generated files on isolated branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html src/philosophy_study_notes.html service-worker.js
+          git diff --cached --quiet && exit 0
+          git commit -m "Rebuild publication for inline terminology preview"
+          git push origin HEAD:refs/heads/build/terminology-publication-preview-20261201
