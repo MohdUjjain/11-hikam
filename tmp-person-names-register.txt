@@ -1,0 +1,426 @@
+311|James Kellenberger|جيمس كيلنبرغر|Kellenberger|
+312|Keith E. Yandell|كيث ياندل|Yandell|
+313|Anthony Kenny|أنتوني كيني|Kenny|
+314|Samer Tawfiq Ajami|سامر توفيق عجمي||عجمي
+315,365,371,383|Sultan ibn Abd al-Rahman al-Umayri|سلطان بن عبد الرحمن العميري||سلطان العميري;العميري|Sultan al-Umayri
+321,322,323,334,342,351,361|Sami Ameri|سامي عامري||عامري
+324,325|Abdullah ibn Salih al-Ujayri|عبد الله بن صالح العجيري||عبد الله العجيري;العجيري|Abdullah al-Ujayri
+325|Hisham Azmi|هشام عزمي||عزمي
+326,372|Muhammad Baqir al-Sistani|محمد باقر السيستاني||السيستاني|Muhammad Baqir al-Sistani
+328|Karen Armstrong|كارين أرمسترونغ|Armstrong|
+332,352|Ahmed Ibrahim|أحمد إبراهيم||أحمد ابراهيم
+333,343,363|Ali Al Mohsen|علي آل محسن||آل محسن
+335,373|Ayman al-Masri|أيمن المصري||المصري
+336,337|Alister E. McGrath|أليستر ماكغراث|Alister McGrath;Alister;McGrath|
+336,337|Joanna Collicutt McGrath|جوانا كوليكوت ماكغراث|Joanna Collicutt;Joanna|
+338,342,348,349|John C. Lennox|جون لينوكس|John Lennox;Lennox|جون لينوكس;لينوكس
+344,345,346,347,338,349|Michael J. Behe|مايكل بيهي|Michael Behe;Behe|مايكل بيهي;مايكل بيهيه;مايكل بيه
+354|Mohammad Mohammad Rezaei|محمد محمد رضائي||رضائي
+354|Hossein Rahnamaei|حسين رهنمائي||رهنمائي
+354|Muhammad Firas al-Halbawi|محمد فراس الحلباوي||
+362|Hussein Ahmad al-Khishin|حسين أحمد الخشن||الخشن
+364|Abdolhossein Khosropanah|عبد الحسين خسروپناه||خسروپناه;خسرو بناه;عبد الحسين خسروبناه
+364|Muhammad Hussein al-Wasiti|محمد حسين الواسطي||
+382,383|Mostafa Azizi|مصطفى عزيزي||عزيزي
+311,321,322|Immanuel Kant|إيمانويل كانط|Kant|كانط;إيمانويل كانط
+311|Gautama Buddha|غوتاما بوذا|Gautama;Buddha|
+311,313,324,352,362,364,366|Moses|موسى|Moses|موسى عليه السلام;موسى
+312|Edmund Gettier|إدموند غيتيير|Gettier|
+312,313,324,352,361,362,363,364,365,366,371,372|Muhammad|محمد|Muhammad|النبي محمد;محمد صلى الله;محمد ﷺ;نبوة محمد;بعثة محمد;رسول الله صلى الله;النبي صلى الله;النبي ﷺ;لمحمد ﷺ
+312|Tim|تيم|Tim|
+312|Tom|توم|Tom|
+312|Tex|تكس|Tex|
+313,325,334,342,365|Socrates|سقراط|Socrates|سقراط
+313,325,334,342|Plato|أفلاطون|Plato|أفلاطون
+313,334,338,342|Aristotle|أرسطو|Aristotle|أرسطو;ارسطو
+313,314|Georg Wilhelm Friedrich Hegel|غيورغ فيلهلم فريدريش هيغل|G. W. F. Hegel;Hegel|هيغل;هيجل|G. W. F. Hegel
+313,314,371,322|Karl Marx|كارل ماركس|Marx|كارل ماركس;ماركس
+313,314|Ludwig Feuerbach|لودفيغ فويرباخ|Feuerbach|لودفيغ فويرباخ;فويرباخ;فيورباخ
+313,382|Søren Kierkegaard|سورين كيركغارد|Kierkegaard|كير كيجارد;كيركيجارد;كيركجارد;كيركغارد
+313,324,352,362,364,366|Abraham|إبراهيم|Abraham|إبراهيم عليه السلام;إبراهيم والنمروذ;إبراهيم
+313|Euthyphro|أوثيفرون|Euthyphro|
+313|Duns Scotus|دنس سكوت|Scotus|
+313|Karl Jaspers|كارل ياسبرز|Jaspers|
+313,322,351,371|Jean-Paul Sartre|جان بول سارتر|Sartre|جان بول سارتر;سارتر
+313,334|John Stuart Mill|جون ستيوارت مل|Mill|جون ستيوارت مل;جون ستيوارت ميل;جون ستيوارت مِل
+313|Jeremy Bentham|جيريمي بنثام|Bentham|
+313|James Mill|جيمس مل||
+313,324,334,335,342,343,344,345,346,347,348,349,351,371,382|Charles Darwin|تشارلز داروين|Darwin|تشارلز داروين;داروين
+313,338,342,351|Thomas Henry Huxley|توماس هنري هكسلي|T. H. Huxley;Thomas Huxley;Huxley|توماس هكسلي;هكسلي|T. H. Huxley
+313|John Henry Newman|جون هنري نيومان|Newman|
+313|Gottlob Frege|غوتلوب فريغه|Frege|
+313,371|Friedrich Nietzsche|فريدريش نيتشه|Nietzsche|نيتشه
+313,325|William James|ويليام جيمس|William James;James|ويليام جيمس;وليم جيمس;جيمس
+313|Matthew Arnold|ماثيو أرنولد|Arnold|
+313,314,315,325,328,366,382|Sigmund Freud|سيغموند فرويد|Freud|سيجموند فرويد;زيجموند فرويد;سيغموند فرويد;فرويد
+313,382|Ludwig Wittgenstein|لودفيغ فيتغنشتاين|Wittgenstein|ويتغنشتاين;فتغنشتاين
+313|A. J. Ayer|ألفرد جول آير|Ayer|
+313,321,342,351|Alvin Plantinga|ألفن بلانتينغا|Plantinga|ألفن بلانتنجا;ألفن بلنتنجا;بلانتينجا;بلانتنجا;بلنتنجا
+313,314,315,321,322,324,334,335,351|Bertrand Russell|برتراند راسل|Russell|برتراند رسل;برتراند راسل;راسل;رسل
+314,371|Auguste Comte|أوغست كونت|Comte|أوجست كونت;أوغست كونت;كونت
+314|Georges Politzer|جورج بوليتزر|Politzer|جورج بولتزر;بولتزر
+314|Ernest Renan|إرنست رينان|Renan|أرنست رينان;رينان
+314|Carl Gustav Jung|كارل غوستاف يونغ|Carl Jung;Jung|كارل يونج;كارل يونغ;يونج
+314|Muhammad Baqir al-Sadr|محمد باقر الصدر||الشهيد الصدر
+314,333,362,363,366|Ali ibn Abi Talib|علي بن أبي طالب||أمير المؤمنين علي بن أبي طالب;علي بن أبي طالب;الإمام علي;أمير المؤمنين عليه السلام
+314,333,362,366|Ja'far al-Sadiq|جعفر الصادق||الإمام جعفر الصادق;الإمام الصادق;جعفر الصادق;الصادق عليه السلام
+314|Ibn Abi al-Awja|ابن أبي العوجاء||ابن أبي العوجاء
+314,353|Muhammad al-Baqir|محمد الباقر||الإمام أبي جعفر;الإمام أبو جعفر;أبي جعفر عليه السلام;أبو جعفر عليه السلام
+315,325,362,371|Voltaire|فولتير|Voltaire|فولتير
+315|Hervé Rousseau|هيرفيه روسو|Herve Rousseau|هيرفه روسو;هيرفيه روسو
+315|Taha Baqir|طه باقر||
+315|Claude Rivière|كلود ريفيير|Claude Riviere|كلود رفيير;كلود ريفيير
+315,321,323,324,371|Stephen Hawking|ستيفن هوكينغ|Hawking|ستيفن هوكينج;ستيفن هوكنج;ستيفن هاوكنغ;ستيفن هوكينغ;هاوكنغ;هوكنج;هوكينج
+315|Émile Durkheim|إميل دوركايم|Emile Durkheim;Durkheim|دوركايم
+315|Oedipus|أوديب||أوديب
+321|Swami Vivekananda|سوامي فيفيكاناندا||سوامي فيفيكاناندا;فيفيكاناندا
+321|Jamal al-Din al-Qasimi|جمال الدين القاسمي||القاسمي
+321|Ibn Faris|ابن فارس||
+321|Sharaf al-Din al-Tibi|شرف الدين الطيبي||الطيبي
+321,324,325,351,361,365|Ibn Taymiyya|ابن تيمية||ابن تيمية
+321,324,351,361,371|Ibn al-Qayyim|ابن قيم الجوزية||ابن القيم;ابن قيم الجوزية
+321,345|John Calvin|جون كالفن|Calvin|كالفن
+321|Auguste Sabatier|أوغست ساباتيه||أوغيسط ساباتيه;أوغست ساباتيه
+321|Arthur Schopenhauer|آرثر شوبنهاور||شوبنهاور
+321,325|Blaise Pascal|بليز باسكال|Pascal|باسكال
+322|Kai Nielsen|كاي نيلسن||كاي نيلسون;كاي نيلسن
+322|J. L. Mackie|جون ليزلي ماكي||ج. ل. ماكي;ماكي
+322|William Ritchie Sorley|ويليام ريتشي سورلي||ويليام ريتشي سورلي;سورلي
+322|Alex Rosenberg|أليكس روزنبرغ||ألكسندر روزنبرغ;روزنبرغ;روزنبرج
+322|Peter Cave|بيتر كيف||بيتر كاف;بيتر كيف
+322|Joel Marks|جويل ماركس||جويل ماركس
+322|Julian Baggini|جوليان باغيني||جوليان باجيني;جوليان باغيني
+322,342,346|Michael Ruse|مايكل روس|Ruse|مايكل روس
+322,325,334,335,336,337,338,342,344,346,347,348,349,351,371,373|Richard Dawkins|ريتشارد دوكينز|Dawkins|ريتشارد دوكنز;ريتشارد داوكنز;ريتشارد دوكينز;داوكنز;دوكنز;دوكينز
+322,334,373|Sam Harris|سام هاريس|Sam Harris;Harris|سام هاريس;هاريس
+322,342,348,349,326|Francis Collins|فرانسيس كولينز|Francis Collins;Collins|فرانسيس كولنز;فرانسيس كولينز;كولنز
+322,351|C. S. Lewis|سي. إس. لويس|C. S. Lewis|سي. إس. لويس;س. إس. لويس;سي إس لويس
+322|Frank Turek|فرانك تورك||فرانك تورك;فرنك تورك;تورك
+322|Nathaniel|نثنائيل||نثنائيل
+322|Russ Shafer-Landau|روس شيفر لاندو||روس شافر لاندو;روس شيفر لاندو
+322|Sean Carroll|شون كارول||شون كارول
+323,346|Freeman Dyson|فريمان دايسون|Dyson|فريمان دايسون;دايسون
+323,324,325,334|Ibn Rushd|ابن رشد||ابن رشد
+323|Thomas Aquinas|توما الأكويني|Aquinas|توما الأكويني;توما الاكويني;الأكويني
+323,343|William A. Dembski|ويليام ديمبسكي||ويليام دمسكي;وليم ديمبسكي;دمسكي;ديمبسكي
+323|Max Planck|ماكس بلانك||بلانك
+323,334,342,349|Paul Davies|بول ديفيس|Davies|بول ديفيس;ديفيس
+323|George Wald|جورج والد||جورج والد
+323|Robin Collins|روبن كولينز||روبن كولنز;روبن كولينز
+323|Roger Penrose|روجر بنروز||روجر بنروز;بنروز
+323,335|Martin Rees|مارتن ريس||مارتن جون ريس;مارتن ريس;ريس
+323|Lawrence J. Henderson|لورنس هندرسون||لورنس هندرسون;هندرسون
+323|Frank Stillinger|فرانك ستيلنغر||فرانك ستلنجر;فرانك ستيلنغر
+323,343,349,342|Michael Denton|مايكل دنتون|Denton|مايكل دينتون;مايكل دنتون;دينتون;دنتون
+323|Peter van Inwagen|بيتر فان إنواغن||فان إنواجن
+323|Fred Hoyle|فريد هويل|Hoyle|فريد هويل;هويل
+324|Jubayr ibn Mut'im|جبير بن مطعم||جبير بن مطعم
+324|Ibn Kathir|ابن كثير||
+324,325,334|Abu Hamid al-Ghazali|أبو حامد الغزالي||أبي حامد الغزالي;أبو حامد الغزالي;الغزالي
+324|Pharaoh|فرعون||فرعون
+324|Nimrod|النمرود||النمروذ;النمرود
+324|Alexander Vilenkin|ألكسندر فيلينكن||فلينكين;فيلينكن;ألكسندر فلينكين
+324|Ibn Hazm|ابن حزم||
+324|Heinrich Wilhelm Olbers|هاينريش فيلهلم أولبرز||أولبر;أولبرز
+325,346|Daniel Dennett|دانيال دينيت|Dennett|دانييل دينيت;دانيال دينيت;دينيت
+325|Christopher Hitchens|كريستوفر هيتشنز||كريستوفر هيتشنز;هيتشنز
+325|Abd al-Munim al-Shahat|عبد المنعم الشحات||عبد المنعم الشحات
+325|Fadel Soliman|فاضل سليمان||
+325|Hossam Abu al-Bukhari|حسام أبو البخاري||أبو البخاري;حسام أبو البخاري
+325|Ahmed al-Gharib|أحمد الغريب||
+325|Tariq al-Habib|طارق الحبيب||
+325|Paul Vitz|بول فيتز||بول فيتز;فيتز
+325|Abu al-Ala al-Maarri|أبو العلاء المعري||أبي العلاء المعري;أبو العلاء المعري;المعري
+325|Alain de Botton|آلان دو بوتون||آلان دو بوتون;دو بوتون
+325,335|John Locke|جون لوك|Locke|جون لوك;لوك
+325,334,354,364|Ibn Sina (Avicenna)|ابن سينا||ابن سينا
+325|Al-Farabi|الفارابي||
+325|Abu al-Ala al-Mawdudi|أبو الأعلى المودودي||المودودي
+325|Abu Azzah|بوعزة||بوعزة
+326,335,362,349|Antony Flew|أنتوني فلو|Flew|أنتوني فلو;أنطوني فلو;فلو
+326|Ali ibn Abi Talib|علي بن أبي طالب||الإمام علي;أمير المؤمنين
+327|Muhammad ibn Yaqub al-Kulayni|محمد بن يعقوب الكليني||محمد بن يعقوب الكليني;الكليني
+328|Zhuangzi|جوانغ تسي|Zhuangzi|
+328|Wheelwright Bian|بيان|Wheelwright Bian;Bian|
+328|George Steiner|جورج شتاينر|Steiner|
+328|Ludwig van Beethoven|لودفيغ فان بيتهوفن|Beethoven|
+333|Hasan ibn Ali|الحسن بن علي||الإمام الحسن
+333|Ali al-Rida|علي الرضا||أبي الحسن الرضا;أبو الحسن الرضا;الإمام الرضا
+333|Bahlul|بهلول||بهلول
+333|Abu Hanifa|أبو حنيفة||أبي حنيفة;أبو حنيفة
+333|Asim ibn Humayd|عاصم بن حميد||
+333|Al-Allama al-Hilli|العلامة الحلي||العلامة الحلي;الحلي
+333|Musa al-Kazim|موسى الكاظم||الإمام موسى بن جعفر;موسى بن جعفر
+333|Al-Shaykh al-Saduq|الشيخ الصدوق||الصدوق
+334|Al-Maziri|المازري||الإمام المازري;المازري
+334|Al-Nawawi|النووي||
+334|Carl Sagan|كارل ساغان||كارل ساغان;ساغان
+334,383|Andrei Linde|أندريه لينده||أندري لند;أندريه لينده;لينده;لند
+334|William L. Rowe|ويليام رو||ويليام رو
+334|Ninian Smart|نينيان سمارت||نينيان سمارت
+334,346,361|David Hume|ديفيد هيوم|Hume|دافيد هيوم;ديفيد هيوم;هيوم
+334,351|William Lane Craig|ويليام لين كريغ||ويليام لين كريغ;وليم لين كريغ;كريغ
+334|Bruce Reichenbach|بروس رايشنباخ||بروس ريكنباخ;ريكنباخ
+334|Austin Farrer|أوستن فارر||أوستن فرار;فرار
+335|Bassam al-Baghdadi|بسام البغدادي||
+335|Francis Bacon|فرنسيس بيكون||فرانسيس بيكون;فرانسس بيكون;بيكون
+335,338|Douglas Adams|دوغلاس آدامز|Adams|دوغلاس آدمز;دوغلاس آدامز;آدمز
+335,383|Albert Einstein|ألبرت أينشتاين||أينشتاين;اينشتاين
+335|Thomas Jefferson|توماس جيفرسون||توماس جيفرسون
+335,336,338,342,346,348,349,351|Stephen Jay Gould|ستيفن جاي غولد|Gould|ستيفان جاي جولد;جاي جولد;جاي غولد;جولد;غولد
+335|Harris|هاريس||هاريس وزملاؤه
+336,337|Michael Shermer|مايكل شيرمر|Shermer|
+336|George Radda|جورج رادا|Radda|
+336|Neville Chamberlain|نيفيل تشامبرلين|Chamberlain|
+337|Pol Pot|بول بوت||
+337|Alexandra Popescu|ألكساندرا بوبيسكو|Popescu|
+337|Petre Țuțea|بيتري توتسيا|Petre Tutea;Tutea;Țuțea|
+337|Robert Pape|روبرت باب|Pape|
+337|Madame Roland|مدام رولان|Madame Rolande;Roland;Rolande|
+337|John Hartung|جون هارتونغ|Hartung|
+337,338,362,372|Jesus|عيسى المسيح|Jesus Christ;Christ|عيسى عليه السلام;عيسى;المسيح عليه السلام;السيد المسيح
+337|Paul the Apostle|بولس الرسول|Paul|
+337|Peter the Apostle|بطرس الرسول|Peter|
+337|John the Apostle|يوحنا الرسول|John|
+337|Philip the Apostle|فيلبس الرسول|Philip|
+337|Micah|ميخا||
+337|Isaiah|إشعياء||
+337|Kenneth Pargament|كينيث بارغامنت|Pargament|
+337|Terry Eagleton|تيري إيغلتون|Eagleton|
+338|Gian-Carlo Rota|جيان كارلو روتا|Rota|
+338|Russell Grigg|راسل غريغ|Grigg|
+338|Isaac Asimov|إسحاق أسيموف|Asimov|
+338|Chandra Wickramasinghe|شاندرا ويكراماسينغه|Wickramasinghe|
+338|Brian Josephson|برايان جوزفسون|Josephson|
+338,342,348,349|Fred Hoyle|فريد هويل|Hoyle|فريد هويل;هويل
+338|Ingo Rechenberg|إنغو ريشنبرغ|Rechenberg|
+338,343,373|David Berlinski|ديفيد برلينسكي|Berlinski|ديفيد بيرلينسكي;دافيد برلينسكي;برلينسكي
+338,346|Elliott Sober|إليوت سوبر|Sober|
+338|Ronald Fisher|رونالد فيشر|Fisher|
+338|Keith Ward|كيث وارد|Ward|
+338,342|Phillip E. Johnson|فيليب جونسون|Phillip Johnson;Johnson|فيليب جونسون;جونسون
+338,347|Robert Pennock|روبرت بينوك|Pennock|
+338|Robert Berwick|روبرت بيرويك|Berwick|
+338|Marcel-Paul Schützenberger|مارسيل بول شوتزنبرغر|Schützenberger;Schutzenberger|
+338|Steve Fuller|ستيف فولر|Fuller|
+338,349|Stuart Kauffman|ستيوارت كوفمان|Kauffman|
+338|Erwin Schrödinger|إرفين شرودنغر|Schrödinger;Schrodinger|
+338|Aunt Matilda|العمة ماتيلدا||
+338,383|Arthur Leonard Schawlow|آرثر شاولو|Arthur Schawlow;Schawlow|آرثر شاولو
+342|Asa Gray|آسا غراي||آسا جراي;آسا غراي
+342,346,347|Kenneth R. Miller|كينيث ميلر|Kenneth Miller;Miller|كنت ملر;كنت ميلر;كينيث ميلر
+342|John D. Barrow|جون بارو||بارو
+342|Frank J. Tipler|فرانك تيبلر||تبلر;تيبلر
+342|Michael Syvanen|مايكل سيفانن||مايكل سيمنون;سيمنون
+342|Graham Lawton|غراهام لوتون|Lawton|
+342|Carl Woese|كارل ووز||كارل ووز;ووز
+342|Eric Bapteste|إريك بابتيست||إريك بابتيست;بابتيست
+342|Elle Dolgin|إيل دولغين||
+342|Craig Venter|كريغ فنتر||كريج فنتر;فنتر
+342|Sidney Altman|سيدني ألتمان||سيدني ألتمان
+342|Penny Sarchet|بيني سارشيه||
+342|Shi V. Liu|شي في ليو||
+342|Wayne Rossiter|واين روسيتر||واين روسر
+342,348|Niles Eldredge|نايلز إلدردج|Eldredge|إلدردج
+342|Thomas Neville George|توماس نيفيل جورج||توماس نيفيل جورج
+342|Steven M. Stanley|ستيفن ستانلي||س. م. ستانلي;ستانلي
+342|Matthew Wills|ماثيو ويلز||ماثيو ويلز
+342,349,348|Stephen C. Meyer|ستيفن ماير|Stephen Meyer;Meyer|ستيفن ماير
+342|Charles Marshall|تشارلز مارشال||تشارلز مارشل;مارشل
+342|Duane Gish|دوان غيش|Duane Gish|دوان غش;غش
+342,348|Ernst Mayr|إرنست ماير|Mayr|إرنست ماير
+342|Kevin J. Peterson|كيفن بيترسون||كيفن بترسون
+342|Othniel Charles Marsh|أوثنيل تشارلز مارش||أوثنيل مارش
+342|Gordon Rattray Taylor|غوردون راتراي تايلور||جوردون تايلور;جوردن تايلور
+342|Francisco J. Ayala|فرانسيسكو أيالا||فرانسيسكو أيالا
+342,348|Simon Conway Morris|سايمون كونواي موريس|Conway Morris|سيمون كونواي موريس
+342|Matti Leisola|ماتي ليسولا||متي ليزولا;ماتي ليزولا
+342|Wolfgang Pauli|فولفغانغ باولي||فولفغانغ باولي;باولي
+342|Rick Durrett|ريك دوريت||رك دارت
+342|Deena Schmidt|دينا شميت||دينا شمت
+342|Lynn Margulis|لين مارغوليس||لين مارغوليس;مارغوليس
+342|Pierre-Paul Grassé|بيير بول غراسيه||بيير بول غراسي;غراسي
+342|Jerry Coyne|جيري كوين|Coyne|جري كوين;كوين
+342|Jerry Fodor|جيري فودور||جري فودور;فودور
+342|Massimo Piattelli-Palmarini|ماسيمو بياتيللي بالماريني||ماسيمو بياتلي بالمريني;بياتلي بالمريني
+342|Ernst Boris Chain|إرنست بوريس تشين||إرنست شاين;شاين
+342|Mortimer J. Adler|مورتيمر أدلر||مورتيمر أدلر;أدلر
+342|Franklin M. Harold|فرانكلين هارولد||فرانكلن هارولد
+342|Philip S. Skell|فيليب سكل||فيليب سكل;سكل
+342|Cornelius Hunter|كورنيليوس هانتر||كورنليوس هانتر;هانتر
+342|Denis Noble|دينيس نوبل||دنيس نوبل
+342|D. M. S. Watson|د. م. س. واطسون||د. م. س. واطسون;واطسون
+342,353,365,382|Adam|آدم||آدم عليه السلام;آدم
+342|Bernard Wood|برنارد وود||برنارد وود
+342|John Hawks|جون هوكس||جون هاوكس
+342|Jonathan Marks|جوناثان ماركس||جوناثان مارك
+342|Ann Gauger|آن غوغر||آن جوجر
+342|Fazale Rana|فضل رنا||فضل رنا
+342|Raymond Damadian|ريموند داماديان||ريموند دماديان;دماديان
+342|A. E. Wilder-Smith|آرثر وايلدر سميث||ولدر سميث
+342|Richard Smalley|ريتشارد سمولي||ريتشارد سمالي
+342|Richard Lumsden|ريتشارد لمسدن||ريتشارد لمسدن
+342|František Vyskočil|فرانتيشيك فيسكوتشيل||فرانتشيشك فيسكوتشيل
+342|Antoine Lavoisier|أنطوان لافوازييه||لافوازييه
+342|Louis Pasteur|لويس باستور||باستور
+342|Alfred Wegener|ألفريد فيغنر||فيجنر
+342,348|Thomas Nagel|توماس ناغل|Nagel|توماس ناجل;ناجل
+342,348|Mark Ridley|مارك ريدلي|Ridley|مارك ردلي
+342|J. B. S. Haldane|جون هولدين||جون هولدين
+342|J. P. Moreland|جي. بي. مورلاند|Moreland|
+342|Jonathan Sarfati|جوناثان سارفاتي||
+343|Muhammad Hasan Al Yasin|محمد حسن آل ياسين||
+343|Muhammad al-Rida al-Najafi al-Isfahani|محمد الرضا النجفي الأصفهاني||محمد الرضا النجفي الأصفهاني|Muhammad al-Rida al-Najafi
+343|Amr Sherif|عمرو شريف||عمرو شريف;شريف
+343|George Hanna|جورج حنا||جورج حنا
+343|Werner Arber|فيرنر أربر||فرنر آربر
+343|Gerald Schroeder|جيرالد شرودر||جيرالد شرويدر;شرويدر
+343|Peter Brown|بيتر براون||بيتر براون;براون
+343|Jonathan Wells|جوناثان ويلز||جوناثان ويلز;ويلز
+343|Georges Cuvier|جورج كوفييه||جورج كوفييه;كوفييه
+343|Hasan al-Askari|الحسن العسكري||الإمام العسكري
+344,349|Bruce Alberts|بروس ألبرتس|Alberts|
+344|Michael Levine|مايكل ليفين|Levine|
+344|Eric Davidson|إريك ديفيدسون|Davidson|
+344,346|Rube Goldberg|روب غولدبرغ|Goldberg|
+345|William Harvey|ويليام هارفي|Harvey|
+345|Galen|جالينوس||
+345|Hippocrates|أبقراط||
+345|Galileo Galilei|غاليليو غاليلي|Galileo|
+345|Charles Singer|تشارلز سينغر|Singer|
+345|J. J. Thomson|جوزيف جون طومسون|Thomson|
+345|John Kendrew|جون كندرو|Kendrew|
+345|James Watson|جيمس واطسون|Watson|
+345,346,349|Francis Crick|فرانسيس كريك|Crick|
+345|Justus von Liebig|يوستوس فون ليبيغ|Liebig|
+345|Felix Hoppe-Seyler|فيليكس هوبي زايلر|Hoppe-Seyler|
+345|Emil Fischer|إميل فيشر|Fischer|
+345|Max Perutz|ماكس بيروتز|Perutz|
+345|Ernst Haeckel|إرنست هيكل|Haeckel|
+345|King Arthur|الملك آرثر|Arthur|
+346|Diogenes|ديوجينيس||
+346|William Paley|ويليام بيلي|Paley|
+346|Robert Shapiro|روبرت شابيرو|Shapiro|
+346,349|Leslie Orgel|ليزلي أورغل|Orgel|
+346|Douglas Futuyma|دوغلاس فوتويما|Futuyma|
+347|Sharon Begley|شارون بيغلي|Begley|
+347|Russell Doolittle|راسل دوليتل|Doolittle|
+347|H. Allen Orr|هـ. ألن أور|Allen Orr;Orr|
+347|Robert M. Macnab|روبرت ماكناب|Macnab|
+347|Jerry A. Coyne|جيري كوين|Coyne|
+347,349|James A. Shapiro|جيمس شابيرو|James Shapiro;Shapiro|
+348|Theodosius Dobzhansky|ثيودوسيوس دوبجانسكي|Dobzhansky|
+348|Michael Majerus|مايكل ماجيروس|Majerus|
+348|Jonathan Weiner|جوناثان واينر|Weiner|
+348|Steve Jones|ستيف جونز|Jones|
+348|Colin Patterson|كولن باترسون|Patterson|
+348|Joseph Dalton Hooker|جوزيف دالتون هوكر|Hooker|
+348|John Maynard Smith|جون ماينارد سميث|Maynard Smith|
+348|Siegfried Scherer|زيغفريد شيرر|Scherer|
+348|Paul Erbrich|باول إربريش|Erbrich|
+348|Edward O. Wilson|إدوارد ويلسون|Wilson|
+348|Stanislaw Ulam|ستانيسلاف أولام|Ulam|
+348|Peter Medawar|بيتر ميداور|Medawar|
+348|Conrad H. Waddington|كونراد وادينغتون|Waddington|
+348|Marcel-Paul Schützenberger|مارسيل بول شوتزنبرغر|Schützenberger;Schutzenberger|
+348|David M. Raup|ديفيد راوب|Raup|
+348|James W. Valentine|جيمس فالنتاين|Valentine|
+348|Paul Chien|بول تشين|Chien|
+348|Howard J. Van Till|هوارد فان تيل|Van Till|
+348|A. E. Wilder-Smith|آرثر وايلدر سميث|Wilder-Smith|
+349|Jacques Monod|جاك مونو|Monod|
+349|Thomas Cavalier-Smith|توماس كافالييه سميث|Cavalier-Smith|
+349|Alexander Oparin|ألكسندر أوبارين|Oparin|
+349|Stanley Miller|ستانلي ميلر|Miller|
+349|A. G. Cairns-Smith|ألكسندر كيرنز سميث|Cairns-Smith|
+349|Lucilius Balbus|لوسيليوس بالبوس|Balbus|
+349|Cicero|شيشرون||
+349|Ennius|إنيوس||
+349|Boris Belousov|بوريس بيلوسوف|Belousov|
+349|Anatol Zhabotinsky|أناتولي جابوتينسكي|Zhabotinsky;Zhabotinski|
+349|Lord Rayleigh|لورد رايلي|Rayleigh|
+349|Ilya Prigogine|إيليا بريغوجين|Prigogine|
+349|M. Reza Ghadiri|محمد رضا غاديري|Ghadiri|
+349|Klaus Dose|كلاوس دوزه|Dose|
+351|Georg Büchner|غيورغ بوشنر||جورج بوخنر
+351|Michael Martin|مايكل مارتن||مايكل مارتن
+351|Lee Strobel|لي ستروبل||
+351|Gottfried Wilhelm Leibniz|غوتفريد فيلهلم لايبنتس||ليبنتس;لايبنتس|G. W. Leibniz
+351|C. Stephen Layman|سي. ستيفن لايمان||س. ستيفن لايمن;لايمن
+351|Timothy Keller|تيموثي كيلر||تيموثي كلر
+351|Viktor Frankl|فيكتور فرانكل||فكتور فرانكل
+351|Richard Shweder|ريتشارد شويدر||ريتشارد شودر
+351|William Montgomery Watt|ويليام مونتغمري وات||وليام مونتجمري وات
+351|Hideki Endo|هيديكي إندو||إندو
+351|Frederick Copleston|فريدريك كوبلستون||كوبلستون
+351|Andrew Newberg|أندرو نيوبيرغ||أندرو نيوبرغ
+351|Mark Robert Waldman|مارك روبرت والدمان||
+351|Abu Mansur al-Maturidi|أبو منصور الماتريدي||أبي منصور الماتريدي;الماتريدي
+351|Lee Spetner|لي سبتنر||لي سبتنر
+351|Augustine of Hippo|أوغسطينوس||أوغسطين;أوغسطينوس
+351|Adam Swenson|آدم سوينسون||آدم سوينسون
+351|Jane Mary Trau|جين ماري ترو||
+351|Peter van Inwagen|بيتر فان إنواغن||فان إنواجن
+351|Bruce Little|بروس ليتل||بروس لتل
+351|Muhammad Ismail al-Jawish|محمد إسماعيل الجاويش||
+351|Paul Brand|بول براند||
+351|Philip Yancey|فيليب يانسي||
+351|Edward Jenner|إدوارد جينر||إدوارد جنر
+351|Abbas Mahmoud al-Aqqad|عباس محمود العقاد||العقاد
+352|Joseph|يوسف||يوسف عليه السلام;يوسف
+352|Lot|لوط||لوط عليه السلام;لوط
+352|Abu Bakr|أبو بكر||أبي بكر رضي الله عنه;أبو بكر
+353|Ibn Shu'ba al-Harrani|ابن شعبة الحراني||ابن شعبة الحراني
+353|Ibn Umar|ابن عمر||ابن عمر;بن عمر
+353|Ahad Faramarz Qaramaleki|أحد فرامرز قراملكي||قراملكي
+361,365,371|Jean-Jacques Rousseau|جان جاك روسو||جون جاك روسو;جان جاك روسو;روسو
+361|Al-Mawardi|الماوردي||
+361,383|Ibn Hazm|ابن حزم||
+361|Baruch Spinoza|باروخ سبينوزا||سبينوزا
+361|Stanley L. Jaki|ستانلي جاكي||ستانلي جاكي
+361|Richard Whately|ريتشارد واتلي||ريتشارد واتلي;واتلي
+361|Napoleon Bonaparte|نابليون بونابرت||نابليون بونابارت;نابليون بونابرت;نابليون
+361|G. K. Chesterton|غيلبرت كيث تشسترتون||تشيسترتون
+362|Ibn al-Athir|ابن الأثير||
+362|Al-Shahrastani|الشهرستاني||
+362|Al-Nawbakhti|النوبختي||
+362|Abd al-Rahman Badawi|عبد الرحمن بدوي||بدوي
+362|Ibn al-Jawzi|ابن الجوزي||
+362|Ibn al-Rawandi|ابن الراوندي||ابن الراوندي;أبو الحسين أحمد بن يحيى
+362|Al-Sharif al-Murtada|الشريف المرتضى||
+362|Ibn Hajar|ابن حجر||
+362|Musa al-Subaiti|موسى السبيتي||الشيخ موسى السبيتي
+362|Hisham ibn al-Hakam|هشام بن الحكم||هشام بن الحكم;بن الحكم
+363|Malik al-Ashtar|مالك الأشتر||
+363|Husayn ibn Ali|الحسين بن علي||الإمام الحسين
+363,382|Ali Zayn al-Abidin|علي زين العابدين||الإمام علي بن الحسين;الإمام زين العابدين;زين العابدين
+363|Muhammad al-Mahdi|محمد المهدي||المهدي الموعود
+364|Fakhr al-Din al-Razi|فخر الدين الرازي||الرازي
+364,365|Ibn Khaldun|ابن خلدون||
+364|Abd al-Razzaq Lahiji|عبد الرزاق اللاهيجي||المحقق اللاهيجي;اللاهيجي
+364|Asif ibn Barkhiya|آصف بن برخيا||آصف بن برخيا;بن برخيا
+364|Bilqis|بلقيس||
+365|Abu Bakr al-Razi|أبو بكر الرازي||الرازي الطبيب
+365|Fakhr al-Din al-Razi|فخر الدين الرازي||أبو عبد الله الرازي
+365|Ibn Atiyya|ابن عطية||
+365|Baron d'Holbach|البارون دولباخ||دولباخ
+366|Ja'far al-Hadi|جعفر الهادي||الشيخ جعفر الهادي
+371|Taha Abdurrahman|طه عبد الرحمن||
+371|Jacques Maritain|جاك ماريتان||
+371|Zaki Naguib Mahmoud|زكي نجيب محمود||زكي نجيب
+371|Alija Izetbegović|علي عزت بيغوفيتش||علي عزت بيجوفيتش
+371|Will Durant|ويل ديورانت||ول ديورانت
+371|Abdelwahab Elmessiri|عبد الوهاب المسيري||المسيري
+371|Jean-Marie Guyau|جان ماري غيو||جيو
+371|Jamal al-Din al-Afghani|جمال الدين الأفغاني||
+371|Alexis Carrel|ألكسيس كاريل||
+371|Friedrich Engels|فريدريش إنجلز||إنجلز
+371|Herbert Spencer|هربرت سبنسر||سبنسر
+373|Marc Hauser|مارك هاوزر||مارك هاوسر;هاوسر
+373|Peter Singer|بيتر سينغر||بيتر سينجر;سينجر
+373|Richard Schröder|ريتشارد شرودر||ريتشارد شرويدر
+382,383|Nicolaus Copernicus|نيكولاس كوبرنيكوس||كوبرنيكوس
+382|Galileo Galilei|غاليليو غاليلي||غاليليه;غاليليو
+382|Abd al-Aziz ibn Baz|عبد العزيز بن باز||ابن باز
+383|Edward Witten|إدوارد ويتن||ويتن
+383|Henry Margenau|هنري مارغناو||هنري مارجنو;مارجنو
