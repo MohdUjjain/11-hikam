@@ -1,4 +1,4 @@
-name: Section 3 terminology contextual QA
+name: Section 3 terminology contextual QA — compact inline equivalent
 on:
   push:
     branches:
