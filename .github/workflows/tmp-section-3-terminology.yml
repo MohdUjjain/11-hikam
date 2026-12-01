@@ -1,4 +1,4 @@
-name: Isolated Section 3 terminology migration
+name: Section 3 terminology contextual QA
 on:
   push:
     branches:
@@ -20,7 +20,7 @@ jobs:
           python-version: '3.12'
       - name: Apply scoped terminology and verify anchors
         run: |
-          python tmp-terminology-pass.py
+          python tmp-terminology-context-review.py
           python src/build.py
           python src/build.py --check
           python src/tests/verify_publication.py
@@ -81,13 +81,14 @@ jobs:
               page.evaluate("""()=>{window.__printControl.setFilter(['ch3-1-2','ch3-2-1','ch3-3-4','ch3-4-4','ch3-5-4','ch3-7-1','ch3-8-3']);window.__printControl.includeRevision(true);window.dispatchEvent(new Event('beforeprint'));}""")
               page.emulate_media(media='print')
               sheets=page.locator('.js-print-page')
-              assert sheets.count()>0
+              sheet_count=sheets.count()
+              assert sheet_count>0
               assert page.locator('.js-print-page bdi[style="white-space:nowrap"]').count()>0
               overflow=page.evaluate("()=>[...document.querySelectorAll('.js-print-page .js-page-content')].filter(e=>e.scrollWidth-e.clientWidth>3).map(e=>e.scrollWidth-e.clientWidth)")
               assert not overflow,overflow
               pdf=page.pdf(print_background=True,prefer_css_page_size=True)
               assert pdf.startswith(b'%PDF') and len(pdf)>10000
-              report.append({'a4_print_pages':sheets.count(),'pdf_bytes':len(pdf)})
+              report.append({'a4_print_pages':sheet_count,'pdf_bytes':len(pdf)})
               page.evaluate("window.dispatchEvent(new Event('afterprint'))")
               ctx.close();browser.close()
           server.shutdown()
@@ -101,5 +102,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/chapters/subtopic-3-*.html src/reading_companions.json src/docs/editorial/BILINGUAL_TERMINOLOGY_MASTER_REGISTER.md src/docs/editorial/SECTION_3_BILINGUAL_TERMINOLOGY_PASS_2026_12_01.md index.html src/philosophy_study_notes.html service-worker.js
-          git commit -m "Complete Section 3 contextual bilingual terminology pass and rebuild publication"
+          git commit -m "Finalize contextual terminology review and verified publication"
           git push origin HEAD:refs/heads/editorial/bilingual-terminology-section-3-completion
