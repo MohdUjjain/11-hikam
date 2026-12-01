@@ -53,7 +53,7 @@ add={
  'ch3-2-1':[('النزوع الديني','religious disposition'),('«الإحساس الإلهي»','sense of divinity')],
  'ch3-2-2':[('العدمية','moral nihilism'),('الإلزام الأخلاقي','moral obligation'),('الإلزام','moral obligation'),('المادية','materialism','لوازم المادية'),('إطلاق حكمها','absoluteness of the judgment')],
  'ch3-2-3':[('الثوابت','physical constants','الثوابت هي المقادير'),('الحالة الأولى','initial state'),('الضرورة','necessity')],
- 'ch3-2-4':[('الكوني أو الكوزمولوجي','cosmological argument'),('المحرّك الأول','first mover'),('دليلا الحدوث والإمكان','arguments from origination and contingency')],
+ 'ch3-2-4':[('الكوني أو الكوزمولوجي','cosmological argument'),('المحرّك الأول','first mover'),('دليلا الحدوث والإمكان','origination/contingency arguments')],
  'ch3-2-5':[('المادية الاختزالية','reductive materialism')],
  'ch3-3-3':[('الحلول','indwelling'),('التنزيه','divine transcendence')],
  'ch3-4-4':[('Mere evolution','مجرد التطور'),('blood clotting','تخثر الدم')],
