@@ -152,6 +152,7 @@ for line in raw.splitlines():
     if short:d['short']=short
 # Keep source language and written name unchanged. Initials are for long inline labels only.
 shorts={
+ 'Frederick Copleston':'F. Copleston',
  'Georg Wilhelm Friedrich Hegel':'G. W. F. Hegel',
  'Thomas Henry Huxley':'T. H. Huxley',
  'Muhammad ibn Yaqub al-Kulayni':'Muhammad al-Kulayni',
