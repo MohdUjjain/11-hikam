@@ -1,4 +1,4 @@
-name: Section 3 bilingual personal names QA
+name: Section 3 bilingual personal names QA — compact responsive labels
 on:
   push:
     branches:
